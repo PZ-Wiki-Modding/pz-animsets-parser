@@ -156,6 +156,7 @@
             "hideEquippedHandL",
             "hideEquippedHandR",
             "isAnimatingBackwards",
+            "isDraggingCorpse",
             "bMoving",
             "isRendered=false",
             "GrappleGrabAnim",

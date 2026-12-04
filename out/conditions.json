@@ -4,12 +4,6 @@
             "false"
         ]
     },
-    "$GrappledTarget.fallOnFront": {
-        "vanillaValues": [
-            "false",
-            "true"
-        ]
-    },
     "Aim": {
         "vanillaValues": [
             "true",
@@ -455,6 +449,7 @@
             "InsertBullets",
             "Knitting",
             "LightFire_KnotchedPlank",
+            "LoadChamberHandgun",
             "Reload",
             "Loot",
             "MakeChum",

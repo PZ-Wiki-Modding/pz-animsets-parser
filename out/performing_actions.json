@@ -224,6 +224,10 @@
         "file": "LightFire_NotchedPlank_Sat.xml"
     },
     {
+        "action": "LoadChamberHandgun",
+        "file": "LoadChamberHandgun.xml"
+    },
+    {
         "action": "Reload",
         "file": "LoadDblBarrel.xml"
     },
